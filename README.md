@@ -10,15 +10,18 @@ Built by [Ryan Chuah 蔡仁杰](https://www.facebook.com/zcchuah). **[Make your 
 
 ## How to play
 
-- **Roll:** drag along the snow to start a ball, keep rolling to make it bigger
+- **Roll:** drag along the snow to start a ball. It takes its snow from the floor, so keep rolling onto fresh snow and it keeps growing
 - **Stack:** lift a ball onto another, as tall as you like
 - **Throw:** flick a ball and let go
 - **Decorate:** drag carrots, hats, scarves, lights and yard items up from the tray
+- **Smash:** break it with a punch, a pickaxe, a sword or an energy wave. Sword cuts slide apart, and you can pick a piece up to squeeze it back into a ball
 - **Fire:** melt it with a match, a big fire, a blowtorch, a fire spell, a meteor or a heatwave
 - **Greeting:** tap the words to write your own
 - **Reset:** start again with the first snowmen, or with clean snow. Undo works on everything
 
 Keys: `Space` stacks one more ball, `Z` undoes, the arrow keys look left and right.
+
+Falling snow lands and piles up. Choose **Storm** under Snow in the options to refill bare ground and bury the yard fast.
 
 Turn on **Realistic snow** in the options and towers lean, topple, get crushed and melt near the fire.
 
