@@ -17,11 +17,12 @@ Built by [Ryan Chuah 蔡仁杰](https://www.facebook.com/zcchuah). **[Make your 
 - **Smash:** break it with a punch, a pickaxe, a sword or an energy wave. Sword cuts slide apart, and you can pick a piece up to squeeze it back into a ball
 - **Fire:** melt it with a match, a big fire, a blowtorch, a fire spell, a meteor or a heatwave
 - **Greeting:** tap the words to write your own
+- **Look around:** use the + and - buttons, scroll or pinch to zoom, and drag the sky to move
 - **Reset:** start again with the first snowmen, or with clean snow. Undo works on everything
 
-Keys: `Space` stacks one more ball, `Z` undoes, the arrow keys look left and right.
+Keys: `Space` stacks one more ball, `Z` undoes, the arrow keys look left and right, `+` and `-` zoom, `0` fits the view.
 
-Falling snow lands and piles up. Choose **Storm** under Snow in the options to refill bare ground and bury the yard fast.
+Falling snow lands and piles up. Choose **Storm** under Snow in the options for a few seconds of heavy snow that refills bare ground.
 
 Turn on **Realistic snow** in the options and towers lean, topple, get crushed and melt near the fire.
 
